@@ -1,0 +1,7 @@
+# Windows 临时文件
+~$*
+Thumbs.db
+desktop.ini
+
+# 临时输出
+*.tmp

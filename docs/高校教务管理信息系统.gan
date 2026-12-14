@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="高校教务管理信息系统" company="东莞理工学院网络空间安全学院" webLink="" view-date="2026-11-30" view-index="0" gantt-divider-location="540" resource-divider-location="380" version="3.3.3309" locale="zh_CN">
+    <description>软件项目管理 实验1 进度计划。采用WBS分解、工期估算与资源分配，以甘特图和关键路径法编制高校教务管理信息系统的进度计划。</description>
+    <view zooming-state="default:8" id="gantt-chart">
+        <field id="tpd3" name="Name" width="265" order="0"/>
+        <field id="tpd4" name="Begin date" width="95" order="1"/>
+        <field id="tpd5" name="End date" width="95" order="2"/>
+        <field id="tpd6" name="Duration" width="55" order="3"/>
+        <field id="tpd9" name="Predecessors" width="80" order="4"/>
+        <option id="taskLabelRight" value="name"/>
+        <timeline><![CDATA[49]]></timeline>
+        <option id="color.recent"><![CDATA[#ff0066]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="220" order="0"/>
+        <field id="1" name="Default role" width="160" order="1"/>
+        <field id="4" name="Standard rate" width="110" order="2"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="1" uid="1968ef86c5de5e2c8a033d140416a9e7" name="1 项目启动与规划" color="#99ccff" meeting="false" start="2026-11-30" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <task id="2" uid="6d5b0ff324a35b2b8cd20d1766216254" name="1.1 项目立项与范围确认" color="#99ccff" meeting="false" start="2026-11-30" duration="2" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="3" uid="8377c898e5d95b21a233632fe9a3bcc2" name="1.2 项目计划与WBS编制" color="#99ccff" meeting="false" start="2026-12-02" duration="3" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="4" uid="cfc694cd4555597289048c502232cd23" name="2 需求分析" color="#66b3ff" meeting="false" start="2026-12-07" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <task id="5" uid="5d7dedc903b85a0a81e4ac0d63e64eab" name="2.1 教务业务流程调研" color="#66b3ff" meeting="false" start="2026-12-07" duration="4" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="6" uid="81df5ee98cae504884ee60680ddac899" name="2.2 需求规格说明书编写与评审" color="#66b3ff" meeting="false" start="2026-12-11" duration="6" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="8" type="2" difference="0" hardness="Strong"/>
+                <depend id="9" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="7" uid="cd95f8bb08e8512f974f0f218f29b897" name="3 系统设计" color="#ffcc99" meeting="false" start="2026-12-21" duration="8" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <task id="8" uid="e82f628bbefb538c887bb1111e0e2843" name="3.1 总体架构与数据库设计" color="#ffcc99" meeting="false" start="2026-12-21" duration="6" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="9" uid="065a0e305d57545a8dfc1175dfe05739" name="3.2 界面原型设计" color="#ffcc99" meeting="false" start="2026-12-21" duration="4" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="10" uid="688f84e8bb3754fabf3bd46295a6a2a9" name="3.3 概要设计评审" color="#ffcc99" meeting="false" start="2026-12-29" duration="2" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="12" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="11" uid="590219254fd55920a1ff41528e6e4248" name="4 系统开发" color="#99ff99" meeting="false" start="2026-12-31" duration="28" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <task id="12" uid="7903f366902a5b1780b34e7a86029489" name="4.1 基础框架与权限管理" color="#99ff99" meeting="false" start="2026-12-31" duration="6" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="13" type="2" difference="0" hardness="Strong"/>
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="13" uid="b81705a2941b5264ae67f525f42617cd" name="4.2 学生与教师信息管理子系统" color="#99ff99" meeting="false" start="2027-01-08" duration="8" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="14" uid="1273850719a45d9f915b479d11234322" name="4.3 课程与选课管理子系统" color="#99ff99" meeting="false" start="2027-01-08" duration="12" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="15" type="2" difference="0" hardness="Strong"/>
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="15" uid="6efa951c1ab55f0b878e2836bc2f5722" name="4.4 成绩管理子系统" color="#99ff99" meeting="false" start="2027-01-26" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="16" uid="c754974c5e895a8bb4c51e4d98d95ecc" name="4.5 排课管理子系统" color="#99ff99" meeting="false" start="2027-01-26" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="17" uid="e3996f08942951d9adc826c2b0bb0a4e" name="5 系统测试" color="#ffcc66" meeting="false" start="2027-02-09" duration="11" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <task id="18" uid="cb3526b9d1365237bf9654025bd45d51" name="5.1 集成联调与系统测试" color="#ffcc66" meeting="false" start="2027-02-09" duration="8" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="19" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="19" uid="afca3a18e2ee52d1880d713161dca4cb" name="5.2 用户验收测试" color="#ffcc66" meeting="false" start="2027-02-19" duration="3" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="21" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="20" uid="a05c5f4c45f95c489d75421ec3eb094f" name="6 部署、培训与验收" color="#cc99ff" meeting="false" start="2027-02-24" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <task id="21" uid="6e6ba66014f15f7399cd0131d8daaee5" name="6.1 环境部署与历史数据迁移" color="#cc99ff" meeting="false" start="2027-02-24" duration="3" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <depend id="22" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="22" uid="bb1f07fe26995888b75eb230037e666c" name="6.2 教务人员培训与项目验收" color="#cc99ff" meeting="false" start="2027-03-01" duration="4" complete="0" expand="true" cost-manual-value="0" cost-calculated="false"/>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="项目经理" function="0" contacts="" phone="">
+            <rate name="standard" value="1200"/>
+        </resource>
+        <resource id="1" name="系统分析师" function="1" contacts="" phone="">
+            <rate name="standard" value="1000"/>
+        </resource>
+        <resource id="2" name="架构师" function="2" contacts="" phone="">
+            <rate name="standard" value="1200"/>
+        </resource>
+        <resource id="3" name="数据库设计师" function="3" contacts="" phone="">
+            <rate name="standard" value="1000"/>
+        </resource>
+        <resource id="4" name="UI设计师" function="4" contacts="" phone="">
+            <rate name="standard" value="800"/>
+        </resource>
+        <resource id="5" name="开发工程师A" function="5" contacts="" phone="">
+            <rate name="standard" value="800"/>
+        </resource>
+        <resource id="6" name="开发工程师B" function="5" contacts="" phone="">
+            <rate name="standard" value="800"/>
+        </resource>
+        <resource id="7" name="开发工程师C" function="5" contacts="" phone="">
+            <rate name="standard" value="800"/>
+        </resource>
+        <resource id="8" name="测试工程师" function="6" contacts="" phone="">
+            <rate name="standard" value="700"/>
+        </resource>
+        <resource id="9" name="实施工程师" function="7" contacts="" phone="">
+            <rate name="standard" value="700"/>
+        </resource>
+    </resources>
+    <allocations>
+        <allocation task-id="2" resource-id="0" function="0" responsible="false" load="50.0"/>
+        <allocation task-id="3" resource-id="0" function="0" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="1" function="1" responsible="true" load="100.0"/>
+        <allocation task-id="6" resource-id="1" function="1" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="2" function="2" responsible="false" load="50.0"/>
+        <allocation task-id="8" resource-id="3" function="3" responsible="false" load="50.0"/>
+        <allocation task-id="9" resource-id="4" function="4" responsible="true" load="100.0"/>
+        <allocation task-id="10" resource-id="2" function="2" responsible="false" load="50.0"/>
+        <allocation task-id="10" resource-id="0" function="0" responsible="false" load="50.0"/>
+        <allocation task-id="12" resource-id="5" function="5" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="5" function="5" responsible="true" load="100.0"/>
+        <allocation task-id="14" resource-id="6" function="6" responsible="true" load="100.0"/>
+        <allocation task-id="15" resource-id="6" function="6" responsible="true" load="100.0"/>
+        <allocation task-id="16" resource-id="7" function="7" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="8" function="8" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="5" function="5" responsible="false" load="50.0"/>
+        <allocation task-id="19" resource-id="8" function="8" responsible="false" load="50.0"/>
+        <allocation task-id="19" resource-id="0" function="0" responsible="false" load="50.0"/>
+        <allocation task-id="21" resource-id="9" function="9" responsible="true" load="100.0"/>
+        <allocation task-id="22" resource-id="9" function="9" responsible="false" load="50.0"/>
+        <allocation task-id="22" resource-id="0" function="0" responsible="false" load="50.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+    <roles>
+        <role id="0" name="项目经理"/>
+        <role id="1" name="系统分析师"/>
+        <role id="2" name="架构师"/>
+        <role id="3" name="数据库设计师"/>
+        <role id="4" name="UI设计师"/>
+        <role id="5" name="开发工程师"/>
+        <role id="6" name="测试工程师"/>
+        <role id="7" name="实施工程师"/>
+    </roles>
+</project>
